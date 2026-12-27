@@ -1,0 +1,2746 @@
+{
+  "schema_version": 1,
+  "title": "caligula Intelligence Library",
+  "release": "Developer Preview",
+  "record_count": 107,
+  "license": "CC-BY-4.0 (original catalog only)",
+  "resources": [
+    {
+      "id": "D01",
+      "name": "Apple HIG",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "Interface layout, touch gestures, safe areas and platform usability.",
+      "tags": [
+        "ui",
+        "mobile",
+        "touch",
+        "accessibility"
+      ],
+      "source_links": [
+        "https://developer.apple.com/design/human-interface-guidelines/design-principles",
+        "https://developer.apple.com/design/human-interface-guidelines/layout",
+        "https://developer.apple.com/design/human-interface-guidelines/gestures",
+        "https://www.apple.com/legal/internet-services/terms/site.html"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Documentation terms; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "D02",
+      "name": "Google Material Design 3",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "Adaptive layout, spacing and design-system conventions.",
+      "tags": [
+        "ui",
+        "tokens",
+        "layout",
+        "accessibility"
+      ],
+      "source_links": [
+        "https://m3.material.io/m3/pages/grids-spacing",
+        "https://m3.material.io/foundations/designing/structure",
+        "https://developers.google.com/terms/site-policies",
+        "https://github.com/material-components/material-components-android"
+      ],
+      "repository_links": [
+        "https://github.com/material-components/material-components-android"
+      ],
+      "upstream_license_note": "Documentation terms; Apache-2.0 Android code",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "D03",
+      "name": "Microsoft Fluent 2",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "Cross-platform UI patterns and design tokens.",
+      "tags": [
+        "ui",
+        "tokens",
+        "components"
+      ],
+      "source_links": [
+        "https://fluent2.microsoft.design/layout",
+        "https://fluent2.microsoft.design/design-tokens",
+        "https://github.com/microsoft/fluentui/blob/master/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/microsoft/fluentui"
+      ],
+      "upstream_license_note": "MIT code; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "D04",
+      "name": "IBM Carbon",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "Enterprise design patterns, components and themes.",
+      "tags": [
+        "ui",
+        "tokens",
+        "themes"
+      ],
+      "source_links": [
+        "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+        "https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview",
+        "https://github.com/carbon-design-system/carbon/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/carbon-design-system/carbon"
+      ],
+      "upstream_license_note": "Apache-2.0 code; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "D05",
+      "name": "Atlassian Design",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "Design-system foundations for product interfaces.",
+      "tags": [
+        "ui",
+        "spacing",
+        "components"
+      ],
+      "source_links": [
+        "https://atlassian.design/foundations/spacing",
+        "https://atlassian.design/license"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Restricted design-system terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "D06",
+      "name": "Ant Design",
+      "aliases": [],
+      "categories": [
+        "design"
+      ],
+      "summary": "React interface components and design conventions.",
+      "tags": [
+        "ui",
+        "react",
+        "layout"
+      ],
+      "source_links": [
+        "https://ant.design/docs/spec/values",
+        "https://ant.design/docs/spec/detail-page",
+        "https://ant.design/docs/spec/reaction",
+        "https://github.com/ant-design/ant-design/blob/master/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/ant-design/ant-design"
+      ],
+      "upstream_license_note": "MIT code; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M01",
+      "name": "AffectUI",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "React components for agent runs, decisions and tool call interfaces.",
+      "tags": [
+        "react",
+        "dashboard",
+        "agents",
+        "ui"
+      ],
+      "source_links": [
+        "https://github.com/flohoeller/affectui",
+        "https://www.affectui.com/docs",
+        "https://github.com/flohoeller/affectui/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/flohoeller/affectui"
+      ],
+      "upstream_license_note": "MIT public repository; Pro separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M02",
+      "name": "Anime.js",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Animate properties and choreograph interface transitions.",
+      "tags": [
+        "animation",
+        "javascript",
+        "motion"
+      ],
+      "source_links": [
+        "https://github.com/juliangarnier/anime",
+        "https://animejs.com/documentation",
+        "https://github.com/juliangarnier/anime/blob/master/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/juliangarnier/anime"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M03",
+      "name": "Blender",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Model, render and export 3D assets offline.",
+      "tags": [
+        "3d",
+        "modeling",
+        "rendering",
+        "gltf"
+      ],
+      "source_links": [
+        "https://github.com/blender/blender",
+        "https://docs.blender.org/manual/en/latest",
+        "https://www.blender.org/about/license"
+      ],
+      "repository_links": [
+        "https://github.com/blender/blender"
+      ],
+      "upstream_license_note": "GPL; file and asset terms vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M04",
+      "name": "Lottie Web",
+      "aliases": [
+        "lottie",
+        "lottie-web",
+        "airbnb/lottie-web"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Render vector animation documents in web interfaces.",
+      "tags": [
+        "animation",
+        "svg",
+        "canvas"
+      ],
+      "source_links": [
+        "https://github.com/airbnb/lottie-web",
+        "https://github.com/airbnb/lottie-web/blob/master/LICENSE.md",
+        "https://github.com/airbnb/lottie-web/issues/3048"
+      ],
+      "repository_links": [
+        "https://github.com/airbnb/lottie-web"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "bede03d25d232826e0c9dca1733d542d8a7754fb"
+    },
+    {
+      "id": "M05",
+      "name": "Konva",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Interactive canvas drawing and hit testing.",
+      "tags": [
+        "canvas",
+        "2d",
+        "interaction"
+      ],
+      "source_links": [
+        "https://github.com/konvajs/konva",
+        "https://konvajs.org",
+        "https://github.com/konvajs/konva/blob/master/README.md"
+      ],
+      "repository_links": [
+        "https://github.com/konvajs/konva"
+      ],
+      "upstream_license_note": "MIT reported; verify",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M06",
+      "name": "Motion (Framer Motion)",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "React transitions, gesture feedback and layout animation.",
+      "tags": [
+        "react",
+        "animation",
+        "gestures"
+      ],
+      "source_links": [
+        "https://github.com/motiondivision/motion",
+        "https://motion.dev/docs/react",
+        "https://github.com/motiondivision/motion/blob/main/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/motiondivision/motion"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M07",
+      "name": "Lume",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Declarative 3D interfaces using web components.",
+      "tags": [
+        "3d",
+        "web components",
+        "webgl"
+      ],
+      "source_links": [
+        "https://github.com/lume/lume",
+        "https://lume.io",
+        "https://github.com/lume/lume/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/lume/lume"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M08",
+      "name": "Manim Community",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Programmatic mathematical animations and explanatory scenes.",
+      "tags": [
+        "animation",
+        "python",
+        "education"
+      ],
+      "source_links": [
+        "https://github.com/ManimCommunity/manim",
+        "https://docs.manim.community/en/stable",
+        "https://github.com/ManimCommunity/manim/blob/main/LICENSE.community"
+      ],
+      "repository_links": [
+        "https://github.com/ManimCommunity/manim"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M09",
+      "name": "gifenc",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Encode GIF images and animation frames.",
+      "tags": [
+        "image",
+        "gif",
+        "encoding"
+      ],
+      "source_links": [
+        "https://github.com/mattdesl/gifenc",
+        "https://github.com/mattdesl/gifenc/blob/main/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/mattdesl/gifenc"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M10",
+      "name": "Remotion Skills",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Reference skills for programmatic video creation.",
+      "tags": [
+        "agents",
+        "video",
+        "prompts"
+      ],
+      "source_links": [
+        "https://github.com/remotion-dev/skills",
+        "https://www.remotion.dev/docs",
+        "https://www.remotion.dev/docs/license/pricing",
+        "https://github.com/remotion-dev/skills/issues/28",
+        "https://github.com/advisories/GHSA-2jqp-f4gr-44fr"
+      ],
+      "repository_links": [
+        "https://github.com/remotion-dev/skills"
+      ],
+      "upstream_license_note": "Per-skill rights unconfirmed; runtime separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M11",
+      "name": "Ola",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Interpolate changing scalar values smoothly.",
+      "tags": [
+        "animation",
+        "interpolation",
+        "javascript"
+      ],
+      "source_links": [
+        "https://github.com/franciscop/ola",
+        "https://github.com/franciscop/ola/blob/master/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/franciscop/ola"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M12",
+      "name": "Two.js",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Draw and animate 2D scenes.",
+      "tags": [
+        "2d",
+        "svg",
+        "canvas"
+      ],
+      "source_links": [
+        "https://github.com/jonobr1/two.js",
+        "https://two.js.org"
+      ],
+      "repository_links": [
+        "https://github.com/jonobr1/two.js"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M13",
+      "name": "Motion Canvas",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Programmatic animated explanatory videos.",
+      "tags": [
+        "video",
+        "animation",
+        "typescript"
+      ],
+      "source_links": [
+        "https://github.com/motion-canvas/motion-canvas",
+        "https://motioncanvas.io/docs",
+        "https://github.com/motion-canvas/motion-canvas/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/motion-canvas/motion-canvas"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M14",
+      "name": "Shifty",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Tween values and control timed animation.",
+      "tags": [
+        "animation",
+        "interpolation"
+      ],
+      "source_links": [
+        "https://github.com/jeremyckahn/shifty",
+        "https://www.npmjs.com/package/shifty"
+      ],
+      "repository_links": [
+        "https://github.com/jeremyckahn/shifty"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "M15",
+      "name": "TweenJS",
+      "aliases": [],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Timeline-based value animation.",
+      "tags": [
+        "animation",
+        "interpolation",
+        "javascript"
+      ],
+      "source_links": [
+        "https://github.com/CreateJS/TweenJS",
+        "https://createjs.com/tweenjs",
+        "https://github.com/CreateJS/TweenJS/blob/master/LICENSE.txt"
+      ],
+      "repository_links": [
+        "https://github.com/CreateJS/TweenJS"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C01",
+      "name": "React Bits",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "Reusable animated React UI examples and effects.",
+      "tags": [
+        "react",
+        "components",
+        "animation"
+      ],
+      "source_links": [
+        "https://www.reactbits.dev/get-started/introduction",
+        "https://github.com/DavidHDev/react-bits",
+        "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/DavidHDev/react-bits"
+      ],
+      "upstream_license_note": "MIT + Commons Clause; no component redistribution",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C02",
+      "name": "Aceternity UI",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "React UI and visual effect references.",
+      "tags": [
+        "react",
+        "ui",
+        "animation"
+      ],
+      "source_links": [
+        "https://ui.aceternity.com",
+        "https://ui.aceternity.com/licence",
+        "https://ui.aceternity.com/pricing"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Custom free/premium terms; item review",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C03",
+      "name": "Motion Primitives",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "Small animated UI primitives.",
+      "tags": [
+        "react",
+        "animation",
+        "components"
+      ],
+      "source_links": [
+        "https://github.com/ibelick/motion-primitives",
+        "https://motion-primitives.com/docs",
+        "https://github.com/ibelick/motion-primitives/blob/main/LICENCE.md"
+      ],
+      "repository_links": [
+        "https://github.com/ibelick/motion-primitives"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C04",
+      "name": "Cult UI",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "React interface patterns and copy-in components.",
+      "tags": [
+        "react",
+        "ui",
+        "components"
+      ],
+      "source_links": [
+        "https://github.com/nolly-studio/cult-ui",
+        "https://www.cult-ui.com/docs",
+        "https://github.com/nolly-studio/cult-ui/blob/main/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/nolly-studio/cult-ui"
+      ],
+      "upstream_license_note": "MIT; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C05",
+      "name": "Animate UI",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "Animated React interface components.",
+      "tags": [
+        "react",
+        "ui",
+        "motion"
+      ],
+      "source_links": [
+        "https://animate-ui.com",
+        "https://github.com/imskyleen/animate-ui",
+        "https://github.com/imskyleen/animate-ui/blob/main/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/imskyleen/animate-ui"
+      ],
+      "upstream_license_note": "MIT + Commons Clause; item review",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "C06",
+      "name": "Libraries.dev",
+      "aliases": [],
+      "categories": [
+        "components"
+      ],
+      "summary": "Visual-effect library and component references.",
+      "tags": [
+        "ui",
+        "shaders",
+        "effects"
+      ],
+      "source_links": [
+        "https://libraries.dev/introduction",
+        "https://libraries.dev/terms"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Mixed item-specific and paid terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N01",
+      "name": "W3C ARIA APG",
+      "aliases": [],
+      "categories": [
+        "accessibility",
+        "design",
+        "components",
+        "motion"
+      ],
+      "summary": "Accessible widgets, keyboard patterns and semantic guidance.",
+      "tags": [
+        "accessibility",
+        "aria",
+        "keyboard"
+      ],
+      "source_links": [
+        "https://www.w3.org/WAI/ARIA/apg/patterns",
+        "https://www.w3.org/WAI/ARIA/apg/about/introduction"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "W3C documentation terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N02",
+      "name": "axe-core",
+      "aliases": [],
+      "categories": [
+        "accessibility",
+        "quality-assurance",
+        "accessibility-performance"
+      ],
+      "summary": "Automated accessibility rule checks.",
+      "tags": [
+        "accessibility",
+        "testing",
+        "audit"
+      ],
+      "source_links": [
+        "https://github.com/dequelabs/axe-core",
+        "https://github.com/dequelabs/axe-core/blob/develop/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/dequelabs/axe-core"
+      ],
+      "upstream_license_note": "MPL-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N03",
+      "name": "Khronos glTF Validator",
+      "aliases": [],
+      "categories": [
+        "graphics",
+        "quality-assurance"
+      ],
+      "summary": "Validate glTF and GLB files against the format requirements.",
+      "tags": [
+        "3d",
+        "gltf",
+        "assets",
+        "validation"
+      ],
+      "source_links": [
+        "https://github.com/KhronosGroup/glTF-Validator",
+        "https://github.com/KhronosGroup/glTF-Validator/blob/main/web/scripts/validator.dart",
+        "https://github.com/KhronosGroup/glTF-Validator/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/KhronosGroup/glTF-Validator"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N04",
+      "name": "React Three Fiber",
+      "aliases": [
+        "react three fiber",
+        "react-three-fiber",
+        "r3f",
+        "@react-three/fiber"
+      ],
+      "categories": [
+        "graphics",
+        "motion"
+      ],
+      "summary": "Render Three.js scenes through React.",
+      "tags": [
+        "react",
+        "3d",
+        "webgl"
+      ],
+      "source_links": [
+        "https://github.com/pmndrs/react-three-fiber",
+        "https://github.com/pmndrs/react-three-fiber/blob/master/LICENSE",
+        "https://github.com/pmndrs/react-three-fiber/blob/master/readme.md"
+      ],
+      "repository_links": [
+        "https://github.com/pmndrs/react-three-fiber"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "d23a8b4b6415ba8df3516a37d379c076c5343e28"
+    },
+    {
+      "id": "N05",
+      "name": "MDN Web Audio examples",
+      "aliases": [],
+      "categories": [
+        "audio"
+      ],
+      "summary": "Examples of browser audio processing techniques.",
+      "tags": [
+        "audio",
+        "browser",
+        "education"
+      ],
+      "source_links": [
+        "https://github.com/mdn/webaudio-examples",
+        "https://github.com/mdn/webaudio-examples/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/mdn/webaudio-examples"
+      ],
+      "upstream_license_note": "CC0 repo; media rights separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N06",
+      "name": "IIIF API specifications",
+      "aliases": [
+        "IIIF implementer guide (N06 subreference)",
+        "IIIF Presentation rights recipe (N06 subreference)"
+      ],
+      "categories": [
+        "data",
+        "graphics",
+        "security"
+      ],
+      "summary": "Interoperable APIs for image delivery and digital-object presentation.",
+      "tags": [
+        "images",
+        "museum",
+        "metadata",
+        "zoom"
+      ],
+      "source_links": [
+        "https://iiif.io/api",
+        "https://iiif.io/api/annex/notes/disclaimer",
+        "https://github.com/IIIF/guides/blob/main/guide_for_implementers.md",
+        "https://iiif.io/api/presentation/3",
+        "https://iiif.io/api/cookbook/recipe/0008-rights"
+      ],
+      "repository_links": [
+        "https://github.com/IIIF/guides"
+      ],
+      "upstream_license_note": "CC BY specifications; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N07",
+      "name": "OpenSeadragon",
+      "aliases": [],
+      "categories": [
+        "graphics",
+        "data",
+        "engineering"
+      ],
+      "summary": "Deep zoom and navigation for high resolution tiled images.",
+      "tags": [
+        "images",
+        "zoom",
+        "canvas"
+      ],
+      "source_links": [
+        "https://github.com/openseadragon/openseadragon",
+        "https://github.com/openseadragon/openseadragon/blob/master/README.md"
+      ],
+      "repository_links": [
+        "https://github.com/openseadragon/openseadragon"
+      ],
+      "upstream_license_note": "BSD-3-Clause reported",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N08",
+      "name": "Playwright",
+      "aliases": [
+        "microsoft/playwright",
+        "playwright"
+      ],
+      "categories": [
+        "quality-assurance",
+        "engineering",
+        "testing",
+        "accessibility-performance"
+      ],
+      "summary": "Automate browser interaction and test web applications.",
+      "tags": [
+        "browser",
+        "testing",
+        "webkit",
+        "qa"
+      ],
+      "source_links": [
+        "https://github.com/microsoft/playwright",
+        "https://github.com/microsoft/playwright/blob/main/packages/playwright/package.json",
+        "https://github.com/microsoft/playwright/blob/main/NOTICE",
+        "https://github.com/microsoft/playwright/releases/tag/v1.66.1",
+        "https://github.com/microsoft/playwright/blob/v1.66.1/packages/playwright-core/package.json",
+        "https://github.com/microsoft/playwright/security/advisories"
+      ],
+      "repository_links": [
+        "https://github.com/microsoft/playwright"
+      ],
+      "upstream_license_note": "Apache-2.0; browser terms separate",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "08ed21cb8b9bf5257839baf867acffcb5a1e2ad4"
+    },
+    {
+      "id": "N09",
+      "name": "OSV-Scanner",
+      "aliases": [
+        "google/osv-scanner"
+      ],
+      "categories": [
+        "security",
+        "engineering",
+        "dependency-governance"
+      ],
+      "summary": "Check dependencies against vulnerability information.",
+      "tags": [
+        "security",
+        "dependencies",
+        "audit"
+      ],
+      "source_links": [
+        "https://github.com/google/osv-scanner/blob/main/README.md",
+        "https://github.com/google/osv-scanner/blob/main/docs/offline-mode.md",
+        "https://github.com/google/osv-scanner/blob/main/docs/license-scanning.md",
+        "https://github.com/google/osv-scanner/blob/main/LICENSE",
+        "https://github.com/google/osv-scanner",
+        "https://github.com/google/osv-scanner/releases/tag/v2.8.1",
+        "https://github.com/google/osv-scanner/blob/v2.8.1/go.mod",
+        "https://google.github.io/osv-scanner/usage/offline-mode",
+        "https://google.github.io/osv-scanner-v1/supported-languages-and-lockfiles"
+      ],
+      "repository_links": [
+        "https://github.com/google/osv-scanner"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N10",
+      "name": "web-vitals",
+      "aliases": [],
+      "categories": [
+        "performance",
+        "engineering"
+      ],
+      "summary": "Measure user-facing browser performance metrics.",
+      "tags": [
+        "performance",
+        "web",
+        "metrics"
+      ],
+      "source_links": [
+        "https://github.com/GoogleChrome/web-vitals",
+        "https://github.com/GoogleChrome/web-vitals/blob/main/src/types.ts",
+        "https://github.com/GoogleChrome/web-vitals/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/GoogleChrome/web-vitals"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N11",
+      "name": "MCP resource specification",
+      "aliases": [],
+      "categories": [
+        "engineering",
+        "agent-context"
+      ],
+      "summary": "Protocol guidance for agent tools, resources and authorization.",
+      "tags": [
+        "agents",
+        "mcp",
+        "interoperability"
+      ],
+      "source_links": [
+        "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/server/resources.mdx",
+        "https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization",
+        "https://github.com/modelcontextprotocol/modelcontextprotocol",
+        "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/modelcontextprotocol/modelcontextprotocol"
+      ],
+      "upstream_license_note": "Mixed MIT/Apache-2.0/CC BY",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N12",
+      "name": "Ajv",
+      "aliases": [],
+      "categories": [
+        "data",
+        "engineering",
+        "security"
+      ],
+      "summary": "Validate JSON data against schemas.",
+      "tags": [
+        "json",
+        "validation",
+        "security"
+      ],
+      "source_links": [
+        "https://github.com/ajv-validator/ajv/blob/master/LICENSE",
+        "https://github.com/ajv-validator/ajv/blob/master/docs/security.md",
+        "https://github.com/ajv-validator/ajv/blob/master/docs/guide/managing-schemas.md"
+      ],
+      "repository_links": [
+        "https://github.com/ajv-validator/ajv"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N13",
+      "name": "Khronos KTX Software",
+      "aliases": [],
+      "categories": [
+        "graphics",
+        "performance"
+      ],
+      "summary": "Prepare and inspect compressed texture assets.",
+      "tags": [
+        "3d",
+        "textures",
+        "compression"
+      ],
+      "source_links": [
+        "https://github.com/khronosgroup/ktx-software",
+        "https://github.com/KhronosGroup/KTX-Software/blob/main/LICENSE.md",
+        "https://github.com/KhronosGroup/KTX-Software/blob/main/REUSE.toml"
+      ],
+      "repository_links": [
+        "https://github.com/khronosgroup/ktx-software",
+        "https://github.com/KhronosGroup/KTX-Software"
+      ],
+      "upstream_license_note": "Apache-2.0; bundled components vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N14",
+      "name": "WebGL2 Fundamentals",
+      "aliases": [],
+      "categories": [
+        "graphics",
+        "performance"
+      ],
+      "summary": "Learn WebGL 2 rendering and shader concepts.",
+      "tags": [
+        "webgl",
+        "shaders",
+        "graphics"
+      ],
+      "source_links": [
+        "https://github.com/gfxfundamentals/webgl2-fundamentals",
+        "https://github.com/gfxfundamentals/webgl2-fundamentals/blob/master/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/gfxfundamentals/webgl2-fundamentals"
+      ],
+      "upstream_license_note": "BSD-style; example assets vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N15",
+      "name": "Web Audio API / AudioWorklet",
+      "aliases": [],
+      "categories": [
+        "audio",
+        "performance"
+      ],
+      "summary": "Browser audio processing, worklets and audio graph specifications.",
+      "tags": [
+        "audio",
+        "browser",
+        "worklet"
+      ],
+      "source_links": [
+        "https://github.com/WebAudio/web-audio-api/blob/main/LICENSE.md",
+        "https://github.com/web-platform-dx/web-features/blob/main/features/audio-worklet.yml",
+        "https://webaudio.github.io/web-audio-api"
+      ],
+      "repository_links": [
+        "https://github.com/WebAudio/web-audio-api",
+        "https://github.com/web-platform-dx/web-features"
+      ],
+      "upstream_license_note": "W3C document terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N17",
+      "name": "Workbox",
+      "aliases": [],
+      "categories": [
+        "data",
+        "performance",
+        "security"
+      ],
+      "summary": "Service-worker strategies and web asset caching.",
+      "tags": [
+        "offline",
+        "pwa",
+        "caching"
+      ],
+      "source_links": [
+        "https://github.com/GoogleChrome/workbox/blob/v7/README.md",
+        "https://github.com/GoogleChrome/workbox/blob/v7/packages/workbox-precaching/src/PrecacheController.ts"
+      ],
+      "repository_links": [
+        "https://github.com/GoogleChrome/workbox"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N18",
+      "name": "React Testing Library",
+      "aliases": [],
+      "categories": [
+        "quality-assurance",
+        "engineering"
+      ],
+      "summary": "Test React UI behavior through user-facing queries.",
+      "tags": [
+        "react",
+        "testing",
+        "accessibility"
+      ],
+      "source_links": [
+        "https://github.com/testing-library/react-testing-library/blob/main/README.md",
+        "https://github.com/testing-library/react-testing-library/blob/main/LICENSE",
+        "https://github.com/testing-library/testing-library-docs/blob/main/docs/react-testing-library/intro.mdx"
+      ],
+      "repository_links": [
+        "https://github.com/testing-library/react-testing-library",
+        "https://github.com/testing-library/testing-library-docs"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N19",
+      "name": "Biome",
+      "aliases": [
+        "biomejs/biome"
+      ],
+      "categories": [
+        "engineering",
+        "quality-assurance",
+        "code-review"
+      ],
+      "summary": "Format and lint web project source code.",
+      "tags": [
+        "lint",
+        "format",
+        "javascript",
+        "typescript"
+      ],
+      "source_links": [
+        "https://github.com/biomejs/biome",
+        "https://github.com/biomejs/biome/blob/main/packages/@biomejs/biome/package.json",
+        "https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.12",
+        "https://github.com/biomejs/biome/blob/%40biomejs%2Fbiome%402.6.12/packages/@biomejs/biome/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/biomejs/biome"
+      ],
+      "upstream_license_note": "MIT OR Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N20",
+      "name": "AGENTS.md format",
+      "aliases": [],
+      "categories": [
+        "engineering",
+        "agent-context"
+      ],
+      "summary": "Discover project instructions intended for coding agents.",
+      "tags": [
+        "agents",
+        "onboarding",
+        "instructions"
+      ],
+      "source_links": [
+        "https://github.com/agentsmd/agents.md",
+        "https://github.com/agentsmd/agents.md/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/agentsmd/agents.md"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N21",
+      "name": "Lighthouse",
+      "aliases": [
+        "GoogleChrome/lighthouse"
+      ],
+      "categories": [
+        "performance",
+        "accessibility",
+        "quality-assurance",
+        "accessibility-performance"
+      ],
+      "summary": "Audit web performance, accessibility and best practices.",
+      "tags": [
+        "performance",
+        "accessibility",
+        "browser"
+      ],
+      "source_links": [
+        "https://github.com/GoogleChrome/lighthouse/blob/main/LICENSE",
+        "https://github.com/GoogleChrome/lighthouse/blob/main/package.json",
+        "https://github.com/GoogleChrome/lighthouse",
+        "https://github.com/GoogleChrome/lighthouse/releases/tag/v13.9.1",
+        "https://github.com/GoogleChrome/lighthouse/blob/v13.9.1/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/GoogleChrome/lighthouse"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N22",
+      "name": "W3C Pointer Events",
+      "aliases": [],
+      "categories": [
+        "motion",
+        "components",
+        "accessibility"
+      ],
+      "summary": "Pointer input specifications for mouse, touch and stylus.",
+      "tags": [
+        "touch",
+        "gestures",
+        "mobile",
+        "input"
+      ],
+      "source_links": [
+        "https://www.w3.org/TR/2026/WD-pointerevents4-20261008",
+        "https://github.com/w3c/pointerevents/blob/gh-pages/index.html"
+      ],
+      "repository_links": [
+        "https://github.com/w3c/pointerevents"
+      ],
+      "upstream_license_note": "W3C document terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "N23",
+      "name": "W3C WebGPU",
+      "aliases": [],
+      "categories": [
+        "graphics",
+        "performance"
+      ],
+      "summary": "Web GPU rendering and compute specifications.",
+      "tags": [
+        "webgpu",
+        "graphics",
+        "shaders"
+      ],
+      "source_links": [
+        "https://www.w3.org/TR/webgpu",
+        "https://www.w3.org/TR/2026/CRD-webgpu-20260623"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "W3C document terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E01",
+      "name": "ryanmcdermott/clean-code-javascript",
+      "aliases": [],
+      "categories": [
+        "craftsmanship"
+      ],
+      "summary": "Readability and maintainability guidance for JavaScript.",
+      "tags": [
+        "javascript",
+        "craftsmanship",
+        "review"
+      ],
+      "source_links": [
+        "https://github.com/ryanmcdermott/clean-code-javascript"
+      ],
+      "repository_links": [
+        "https://github.com/ryanmcdermott/clean-code-javascript"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E02",
+      "name": "labs42io/clean-code-typescript",
+      "aliases": [],
+      "categories": [
+        "typescript-react",
+        "craftsmanship"
+      ],
+      "summary": "Code-quality guidance for TypeScript.",
+      "tags": [
+        "typescript",
+        "craftsmanship",
+        "review"
+      ],
+      "source_links": [
+        "https://github.com/labs42io/clean-code-typescript"
+      ],
+      "repository_links": [
+        "https://github.com/labs42io/clean-code-typescript"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E03",
+      "name": "goldbergyoni/nodebestpractices",
+      "aliases": [],
+      "categories": [
+        "architecture",
+        "security"
+      ],
+      "summary": "Architecture and operational guidance for Node applications.",
+      "tags": [
+        "node",
+        "architecture",
+        "security"
+      ],
+      "source_links": [
+        "https://github.com/goldbergyoni/nodebestpractices"
+      ],
+      "repository_links": [
+        "https://github.com/goldbergyoni/nodebestpractices"
+      ],
+      "upstream_license_note": "CC BY-SA 4.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E04",
+      "name": "goldbergyoni/javascript-testing-best-practices",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Strategies for useful JavaScript test suites.",
+      "tags": [
+        "javascript",
+        "testing"
+      ],
+      "source_links": [
+        "https://github.com/goldbergyoni/javascript-testing-best-practices",
+        "https://github.com/goldbergyoni/javascript-testing-best-practices/blob/master/LICENSE",
+        "https://github.com/goldbergyoni/javascript-testing-best-practices/blob/master/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/goldbergyoni/javascript-testing-best-practices"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E05",
+      "name": "goldbergyoni/nodejs-testing-best-practices",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Node testing patterns and practical test design.",
+      "tags": [
+        "node",
+        "testing"
+      ],
+      "source_links": [
+        "https://github.com/goldbergyoni/nodejs-testing-best-practices"
+      ],
+      "repository_links": [
+        "https://github.com/goldbergyoni/nodejs-testing-best-practices"
+      ],
+      "upstream_license_note": "Unconfirmed; reference only",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E06",
+      "name": "donnemartin/system-design-primer",
+      "aliases": [],
+      "categories": [
+        "architecture"
+      ],
+      "summary": "System-design concepts and architectural tradeoffs.",
+      "tags": [
+        "architecture",
+        "scaling",
+        "systems"
+      ],
+      "source_links": [
+        "https://github.com/donnemartin/system-design-primer"
+      ],
+      "repository_links": [
+        "https://github.com/donnemartin/system-design-primer"
+      ],
+      "upstream_license_note": "CC BY 4.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E07",
+      "name": "alan2207/bulletproof-react",
+      "aliases": [],
+      "categories": [
+        "typescript-react",
+        "architecture"
+      ],
+      "summary": "Example architecture for sizable React applications.",
+      "tags": [
+        "react",
+        "architecture",
+        "typescript"
+      ],
+      "source_links": [
+        "https://github.com/alan2207/bulletproof-react"
+      ],
+      "repository_links": [
+        "https://github.com/alan2207/bulletproof-react"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E08",
+      "name": "RefactoringGuru/refactoring-examples",
+      "aliases": [],
+      "categories": [
+        "craftsmanship"
+      ],
+      "summary": "Refactoring examples for common software design problems.",
+      "tags": [
+        "refactoring",
+        "craftsmanship"
+      ],
+      "source_links": [
+        "https://github.com/RefactoringGuru/refactoring-examples"
+      ],
+      "repository_links": [
+        "https://github.com/RefactoringGuru/refactoring-examples"
+      ],
+      "upstream_license_note": "CC BY-NC-ND 4.0; reference only",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E09",
+      "name": "eslint/eslint",
+      "aliases": [],
+      "categories": [
+        "code-review",
+        "typescript-react"
+      ],
+      "summary": "Configurable JavaScript source linting.",
+      "tags": [
+        "lint",
+        "javascript",
+        "qa"
+      ],
+      "source_links": [
+        "https://github.com/eslint/eslint",
+        "https://github.com/eslint/eslint/releases/tag/v10.17.0",
+        "https://github.com/eslint/eslint/blob/v10.17.0/package.json",
+        "https://github.com/eslint/eslint/security/advisories"
+      ],
+      "repository_links": [
+        "https://github.com/eslint/eslint"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E11",
+      "name": "microsoft/TypeScript",
+      "aliases": [],
+      "categories": [
+        "typescript-react"
+      ],
+      "summary": "Type-check and compile TypeScript applications.",
+      "tags": [
+        "typescript",
+        "compiler",
+        "javascript"
+      ],
+      "source_links": [
+        "https://github.com/microsoft/TypeScript",
+        "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+        "https://github.com/microsoft/TypeScript/blob/v7.1.2/package.json",
+        "https://github.com/microsoft/TypeScript/security/advisories"
+      ],
+      "repository_links": [
+        "https://github.com/microsoft/TypeScript"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E12",
+      "name": "webpro-nl/knip",
+      "aliases": [],
+      "categories": [
+        "architecture",
+        "dependency-governance"
+      ],
+      "summary": "Find unused files, exports and dependencies.",
+      "tags": [
+        "typescript",
+        "dependencies",
+        "cleanup"
+      ],
+      "source_links": [
+        "https://github.com/webpro-nl/knip",
+        "https://github.com/webpro-nl/knip/releases/tag/knip%406.57.0",
+        "https://github.com/webpro-nl/knip/blob/knip%406.57.0/packages/knip/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/webpro-nl/knip"
+      ],
+      "upstream_license_note": "ISC",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E13",
+      "name": "sverweij/dependency-cruiser",
+      "aliases": [],
+      "categories": [
+        "architecture"
+      ],
+      "summary": "Inspect dependency graphs and architectural boundaries.",
+      "tags": [
+        "architecture",
+        "dependencies",
+        "graphs"
+      ],
+      "source_links": [
+        "https://github.com/sverweij/dependency-cruiser",
+        "https://github.com/sverweij/dependency-cruiser/releases/tag/v18.9.1",
+        "https://github.com/sverweij/dependency-cruiser/blob/v18.9.1/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/sverweij/dependency-cruiser"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E14",
+      "name": "semgrep/semgrep",
+      "aliases": [],
+      "categories": [
+        "security"
+      ],
+      "summary": "Pattern-based code security and quality analysis.",
+      "tags": [
+        "security",
+        "static analysis",
+        "sast"
+      ],
+      "source_links": [
+        "https://github.com/semgrep/semgrep",
+        "https://github.com/semgrep/semgrep/releases/tag/v1.190.0",
+        "https://github.com/semgrep/semgrep/blob/v1.190.0/cli/pyproject.toml",
+        "https://github.com/semgrep/semgrep/security/advisories",
+        "https://docs.semgrep.dev/deployment/oss-deployment",
+        "https://semgrep.dev/blog/2024/important-updates-to-semgrep-oss"
+      ],
+      "repository_links": [
+        "https://github.com/semgrep/semgrep"
+      ],
+      "upstream_license_note": "LGPL-2.1; rule terms may vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E16",
+      "name": "vitest-dev/vitest",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Run fast JavaScript and TypeScript tests.",
+      "tags": [
+        "testing",
+        "vite",
+        "typescript"
+      ],
+      "source_links": [
+        "https://github.com/vitest-dev/vitest",
+        "https://github.com/vitest-dev/vitest/releases/tag/v5.1.2",
+        "https://github.com/vitest-dev/vitest/blob/v5.1.2/packages/vitest/package.json",
+        "https://github.com/vitest-dev/vitest/security/advisories",
+        "https://github.com/vitest-dev/vitest/security/advisories/GHSA-p458-7748-mcp3"
+      ],
+      "repository_links": [
+        "https://github.com/vitest-dev/vitest"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E17",
+      "name": "stryker-mutator/stryker-js",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Measure test effectiveness using mutation testing.",
+      "tags": [
+        "testing",
+        "mutation",
+        "qa"
+      ],
+      "source_links": [
+        "https://github.com/stryker-mutator/stryker-js",
+        "https://github.com/stryker-mutator/stryker-js/releases/tag/v10.2.0",
+        "https://github.com/stryker-mutator/stryker-js/blob/v10.2.0/packages/core/package.json"
+      ],
+      "repository_links": [
+        "https://github.com/stryker-mutator/stryker-js"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "E19",
+      "name": "gitleaks/gitleaks",
+      "aliases": [],
+      "categories": [
+        "security"
+      ],
+      "summary": "Detect potential credentials committed to source repositories.",
+      "tags": [
+        "security",
+        "secrets",
+        "git"
+      ],
+      "source_links": [
+        "https://github.com/gitleaks/gitleaks",
+        "https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1",
+        "https://github.com/gitleaks/gitleaks/blob/v8.30.1/go.mod",
+        "https://github.com/gitleaks/gitleaks-action"
+      ],
+      "repository_links": [
+        "https://github.com/gitleaks/gitleaks",
+        "https://github.com/gitleaks/gitleaks-action"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A01",
+      "name": "Prettier",
+      "aliases": [],
+      "categories": [
+        "code-review"
+      ],
+      "summary": "Format source files consistently.",
+      "tags": [
+        "format",
+        "javascript",
+        "typescript"
+      ],
+      "source_links": [
+        "https://github.com/prettier/prettier"
+      ],
+      "repository_links": [
+        "https://github.com/prettier/prettier"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A03",
+      "name": "OpenSSF Scorecard",
+      "aliases": [],
+      "categories": [
+        "dependency-governance"
+      ],
+      "summary": "Evaluate open-source supply-chain practices.",
+      "tags": [
+        "security",
+        "supply chain",
+        "audit"
+      ],
+      "source_links": [
+        "https://github.com/ossf/scorecard"
+      ],
+      "repository_links": [
+        "https://github.com/ossf/scorecard"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A04",
+      "name": "fast-check",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Generate test cases using properties and invariants.",
+      "tags": [
+        "testing",
+        "property testing"
+      ],
+      "source_links": [
+        "https://github.com/dubzzz/fast-check"
+      ],
+      "repository_links": [
+        "https://github.com/dubzzz/fast-check"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A05",
+      "name": "typescript-eslint",
+      "aliases": [],
+      "categories": [
+        "typescript-react",
+        "code-review"
+      ],
+      "summary": "TypeScript-aware linting infrastructure.",
+      "tags": [
+        "lint",
+        "typescript",
+        "qa"
+      ],
+      "source_links": [
+        "https://typescript-eslint.io/users/dependency-versions",
+        "https://github.com/typescript-eslint/typescript-eslint",
+        "https://github.com/typescript-eslint/typescript-eslint/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/typescript-eslint/typescript-eslint"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A06",
+      "name": "Node native test runner",
+      "aliases": [],
+      "categories": [
+        "testing"
+      ],
+      "summary": "Built-in Node.js test runner and assertions.",
+      "tags": [
+        "node",
+        "testing",
+        "native tools"
+      ],
+      "source_links": [
+        "https://nodejs.org/api/test.html"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Node distribution terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "A07",
+      "name": "pnpm audit",
+      "aliases": [],
+      "categories": [
+        "security",
+        "dependency-governance"
+      ],
+      "summary": "Check pnpm dependency lockfiles against advisories.",
+      "tags": [
+        "security",
+        "pnpm",
+        "dependencies"
+      ],
+      "source_links": [
+        "https://pnpm.io/cli/audit"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Tool and registry terms",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE01",
+      "name": "C++ Core Guidelines",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "C++ ownership, memory safety and API design guidance.",
+      "tags": [
+        "cpp",
+        "native",
+        "craftsmanship"
+      ],
+      "source_links": [
+        "https://github.com/isocpp/CppCoreGuidelines",
+        "https://github.com/isocpp/CppCoreGuidelines/blob/master/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/isocpp/CppCoreGuidelines"
+      ],
+      "upstream_license_note": "Documentation terms; reference",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE02",
+      "name": "LLVM/Clang",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Compile, analyze and sanitize C/C++ programs.",
+      "tags": [
+        "cpp",
+        "compiler",
+        "sanitizers"
+      ],
+      "source_links": [
+        "https://github.com/llvm/llvm-project/releases",
+        "https://github.com/llvm/llvm-project/blob/main/LICENSE.TXT",
+        "https://github.com/llvm/llvm-project/security",
+        "https://clang.llvm.org/extra/clang-tidy",
+        "https://clang.llvm.org/docs/AddressSanitizer.html",
+        "https://emscripten.org/docs/debugging/Sanitizers.html",
+        "https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html"
+      ],
+      "repository_links": [
+        "https://github.com/llvm/llvm-project"
+      ],
+      "upstream_license_note": "Apache-2.0 with LLVM exception",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE03",
+      "name": "Emscripten",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Build C/C++ code for WebAssembly targets.",
+      "tags": [
+        "wasm",
+        "cpp",
+        "compiler"
+      ],
+      "source_links": [
+        "https://github.com/emscripten-core/emscripten",
+        "https://github.com/emscripten-core/emscripten/releases",
+        "https://github.com/emscripten-core/emscripten/blob/main/LICENSE",
+        "https://github.com/emscripten-core/emscripten/security",
+        "https://emscripten.org/docs"
+      ],
+      "repository_links": [
+        "https://github.com/emscripten-core/emscripten"
+      ],
+      "upstream_license_note": "MIT/NCSA; ports vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE04",
+      "name": "WebAssembly",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Portable binary execution and browser integration standards.",
+      "tags": [
+        "wasm",
+        "browser",
+        "performance"
+      ],
+      "source_links": [
+        "https://github.com/WebAssembly/spec",
+        "https://github.com/WebAssembly/spec/blob/main/LICENSE",
+        "https://webassembly.org/docs/security",
+        "https://developer.mozilla.org/en-US/docs/WebAssembly/Reference/JavaScript_interface/instantiateStreaming_static",
+        "https://webkit.org/blog/7956/new-webkit-features-in-safari-11",
+        "https://emscripten.org/docs/porting/simd.html",
+        "https://developer.apple.com/documentation/safari-release-notes/safari-16_4-release-notes",
+        "https://web-platform-dx.github.io/web-features-explorer/features/wasm-simd"
+      ],
+      "repository_links": [
+        "https://github.com/WebAssembly/spec"
+      ],
+      "upstream_license_note": "Directory-specific licenses",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE05",
+      "name": "Eigen",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Linear algebra routines for native applications.",
+      "tags": [
+        "cpp",
+        "linear algebra",
+        "math"
+      ],
+      "source_links": [
+        "https://gitlab.com/libeigen/eigen",
+        "https://gitlab.com/libeigen/eigen/-/tags",
+        "https://libeigen.gitlab.io/pages/licensing_faq"
+      ],
+      "repository_links": [
+        "https://gitlab.com/libeigen/eigen"
+      ],
+      "upstream_license_note": "MPL-2.0 predominant",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE06",
+      "name": "JUCE",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Native audio application and plugin framework.",
+      "tags": [
+        "audio",
+        "cpp",
+        "native"
+      ],
+      "source_links": [
+        "https://github.com/juce-framework/JUCE",
+        "https://github.com/juce-framework/JUCE/releases",
+        "https://github.com/juce-framework/JUCE/blob/master/LICENSE.md"
+      ],
+      "repository_links": [
+        "https://github.com/juce-framework/JUCE"
+      ],
+      "upstream_license_note": "AGPLv3/commercial",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE07",
+      "name": "miniaudio",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Low-level audio playback and processing library.",
+      "tags": [
+        "audio",
+        "native",
+        "c"
+      ],
+      "source_links": [
+        "https://github.com/mackron/miniaudio/releases",
+        "https://github.com/mackron/miniaudio/blob/master/LICENSE",
+        "https://miniaud.io"
+      ],
+      "repository_links": [
+        "https://github.com/mackron/miniaudio"
+      ],
+      "upstream_license_note": "MIT-0/public domain alternative",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE08",
+      "name": "Box2D",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Two-dimensional rigid-body physics.",
+      "tags": [
+        "physics",
+        "2d",
+        "cpp"
+      ],
+      "source_links": [
+        "https://github.com/erincatto/box2d/releases",
+        "https://github.com/erincatto/box2d/blob/main/docs/questions.md"
+      ],
+      "repository_links": [
+        "https://github.com/erincatto/box2d"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE09",
+      "name": "OpenCV",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Computer vision and image processing.",
+      "tags": [
+        "vision",
+        "image",
+        "python"
+      ],
+      "source_links": [
+        "https://github.com/opencv/opencv/releases",
+        "https://opencv.org/license",
+        "https://github.com/opencv/opencv/security",
+        "https://docs.opencv.org"
+      ],
+      "repository_links": [
+        "https://github.com/opencv/opencv"
+      ],
+      "upstream_license_note": "Apache-2.0 modern releases; codecs vary",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE10",
+      "name": "Open CASCADE Technology",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Solid modeling and computational geometry.",
+      "tags": [
+        "cad",
+        "geometry",
+        "3d"
+      ],
+      "source_links": [
+        "https://github.com/Open-Cascade-SAS/OCCT/releases",
+        "https://github.com/Open-Cascade-SAS/OCCT/blob/master/dox/license.md",
+        "https://github.com/Open-Cascade-SAS/OCCT/blob/master/dox/introduction/introduction.md",
+        "https://github.com/donalffons/opencascade.js",
+        "https://ocjs.org/docs/about"
+      ],
+      "repository_links": [
+        "https://github.com/Open-Cascade-SAS/OCCT",
+        "https://github.com/donalffons/opencascade.js"
+      ],
+      "upstream_license_note": "LGPL-2.1 with exception",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE11",
+      "name": "Google Benchmark",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Microbenchmark native code.",
+      "tags": [
+        "performance",
+        "cpp",
+        "benchmark"
+      ],
+      "source_links": [
+        "https://github.com/google/benchmark/releases",
+        "https://github.com/google/benchmark/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/google/benchmark"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE12",
+      "name": "GoogleTest",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Unit testing for C++ applications.",
+      "tags": [
+        "cpp",
+        "testing",
+        "native"
+      ],
+      "source_links": [
+        "https://github.com/google/googletest/releases",
+        "https://github.com/google/googletest/blob/main/LICENSE"
+      ],
+      "repository_links": [
+        "https://github.com/google/googletest"
+      ],
+      "upstream_license_note": "BSD-3-Clause",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "NE13",
+      "name": "CMake",
+      "aliases": [],
+      "categories": [
+        "native"
+      ],
+      "summary": "Configure and build native software projects.",
+      "tags": [
+        "build",
+        "cpp",
+        "native"
+      ],
+      "source_links": [
+        "https://github.com/Kitware/CMake",
+        "https://gitlab.kitware.com/cmake/cmake",
+        "https://cmake.org/download",
+        "https://cmake.org/licensing"
+      ],
+      "repository_links": [
+        "https://github.com/Kitware/CMake"
+      ],
+      "upstream_license_note": "BSD-3-Clause core",
+      "review_state": "reference-only; verify current source and exact version before reuse"
+    },
+    {
+      "id": "XSP01",
+      "name": "Codex",
+      "aliases": [
+        "openai codex",
+        "codex",
+        "openai/codex"
+      ],
+      "categories": [
+        "engineering"
+      ],
+      "summary": "Terminal coding agent and software-development workflow.",
+      "tags": [
+        "agents",
+        "coding",
+        "cli"
+      ],
+      "source_links": [
+        "https://github.com/openai/codex"
+      ],
+      "repository_links": [
+        "https://github.com/openai/codex"
+      ],
+      "upstream_license_note": "Apache-2.0 CLI; service use separate",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "b78f3a1653d39a37b975a8a8c1a0b9e7a6ff1b4e"
+    },
+    {
+      "id": "XSP02",
+      "name": "OpenAI Skills",
+      "aliases": [
+        "openai skills",
+        "openai/skills",
+        "codex skills"
+      ],
+      "categories": [
+        "engineering"
+      ],
+      "summary": "Legacy collection of agent skills; current examples are in OpenAI Plugins.",
+      "tags": [
+        "agents",
+        "skills",
+        "prompts"
+      ],
+      "source_links": [
+        "https://github.com/openai/skills",
+        "https://github.com/openai/plugins"
+      ],
+      "repository_links": [
+        "https://github.com/openai/skills",
+        "https://github.com/openai/plugins"
+      ],
+      "upstream_license_note": "Per-skill terms; legacy catalog deprecated",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    {
+      "id": "XSP03",
+      "name": "MCP Servers",
+      "aliases": [
+        "mcp servers",
+        "modelcontextprotocol/servers",
+        "mcp reference servers"
+      ],
+      "categories": [
+        "engineering"
+      ],
+      "summary": "Reference server implementations for the Model Context Protocol.",
+      "tags": [
+        "mcp",
+        "agents",
+        "servers"
+      ],
+      "source_links": [
+        "https://github.com/modelcontextprotocol/servers"
+      ],
+      "repository_links": [
+        "https://github.com/modelcontextprotocol/servers"
+      ],
+      "upstream_license_note": "Mixed MIT/Apache-2.0/CC BY",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "aeb33c4a7f9761f1428760579209344cbb7cb997"
+    },
+    {
+      "id": "XSP04",
+      "name": "Three.js",
+      "aliases": [
+        "three.js",
+        "threejs",
+        "mrdoob/three.js"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Web 3D scenes, geometry, materials and rendering.",
+      "tags": [
+        "threejs",
+        "3d",
+        "webgl",
+        "gltf"
+      ],
+      "source_links": [
+        "https://github.com/mrdoob/three.js"
+      ],
+      "repository_links": [
+        "https://github.com/mrdoob/three.js"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "9f75186752b0f456519e854f49f326e368bfa956"
+    },
+    {
+      "id": "XSP06",
+      "name": "LYGIA",
+      "aliases": [
+        "lygia",
+        "patriciogonzalezvivo/lygia"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Modular shader functions for multiple shading languages.",
+      "tags": [
+        "shaders",
+        "glsl",
+        "wgsl"
+      ],
+      "source_links": [
+        "https://github.com/patriciogonzalezvivo/lygia"
+      ],
+      "repository_links": [
+        "https://github.com/patriciogonzalezvivo/lygia"
+      ],
+      "upstream_license_note": "Prosperity/Patron; commercial restrictions",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "5a0a52309830c71c67782699d0e92d73f28f42ef"
+    },
+    {
+      "id": "XSP07",
+      "name": "GPU Pathtracer",
+      "aliases": [
+        "gpu pathtracer",
+        "gpu path tracer",
+        "three-gpu-pathtracer"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "GPU path tracing renderer for Three.js scenes.",
+      "tags": [
+        "3d",
+        "ray tracing",
+        "rendering"
+      ],
+      "source_links": [
+        "https://github.com/gkjohnson/three-gpu-pathtracer"
+      ],
+      "repository_links": [
+        "https://github.com/gkjohnson/three-gpu-pathtracer"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "bccf8e7f485fb016826e3951c807105285862124"
+    },
+    {
+      "id": "XSP08",
+      "name": "CesiumJS",
+      "aliases": [
+        "cesiumjs",
+        "cesium js",
+        "cesiumgs/cesium"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Interactive globes, maps and geographic visualization.",
+      "tags": [
+        "geospatial",
+        "3d",
+        "maps"
+      ],
+      "source_links": [
+        "https://github.com/CesiumGS/cesium"
+      ],
+      "repository_links": [
+        "https://github.com/CesiumGS/cesium"
+      ],
+      "upstream_license_note": "Apache-2.0 code; data/services separate",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "27d026f47c8bc4460997d586f0ae28fae9da301a"
+    },
+    {
+      "id": "XSP09",
+      "name": "Infinigen",
+      "aliases": [
+        "infinigen",
+        "princeton-vl/infinigen"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Procedurally generate environments and synthetic 3D datasets.",
+      "tags": [
+        "3d",
+        "procedural",
+        "python"
+      ],
+      "source_links": [
+        "https://github.com/princeton-vl/infinigen"
+      ],
+      "repository_links": [
+        "https://github.com/princeton-vl/infinigen"
+      ],
+      "upstream_license_note": "BSD-3-Clause code; assets separate",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "3a33ea7191a9cece395eb572ee6136643b3c2a80"
+    },
+    {
+      "id": "XSP10",
+      "name": "Remotion",
+      "aliases": [
+        "remotion",
+        "remotion-dev/remotion"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Construct videos programmatically using React.",
+      "tags": [
+        "react",
+        "video",
+        "rendering"
+      ],
+      "source_links": [
+        "https://github.com/remotion-dev/remotion"
+      ],
+      "repository_links": [
+        "https://github.com/remotion-dev/remotion"
+      ],
+      "upstream_license_note": "Custom eligibility-based license",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "0af97f6829df0c7291a9381e55fc94fee4737ad1"
+    },
+    {
+      "id": "XSP11",
+      "name": "Blender MCP",
+      "aliases": [
+        "blender mcp",
+        "blender-mcp",
+        "mcp-for-blender",
+        "ahujasid/mcp-for-blender"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Third-party MCP integration for controlling Blender.",
+      "tags": [
+        "blender",
+        "agents",
+        "mcp",
+        "3d"
+      ],
+      "source_links": [
+        "https://github.com/ahujasid/mcp-for-blender"
+      ],
+      "repository_links": [
+        "https://github.com/ahujasid/mcp-for-blender"
+      ],
+      "upstream_license_note": "GPL-3.0-or-later current package",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6"
+    },
+    {
+      "id": "XSP12",
+      "name": "Genesis",
+      "aliases": [
+        "genesis physics",
+        "genesis-world",
+        "genesis embodied ai"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Physics simulation for robotics and virtual environments.",
+      "tags": [
+        "physics",
+        "robotics",
+        "python"
+      ],
+      "source_links": [
+        "https://github.com/Genesis-Embodied-AI/genesis-world"
+      ],
+      "repository_links": [
+        "https://github.com/Genesis-Embodied-AI/genesis-world"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "d2e8b299130da63390a7af77c655efabc4e8ed96"
+    },
+    {
+      "id": "XSP13",
+      "name": "Rapier",
+      "aliases": [
+        "rapier",
+        "rapier.js",
+        "dimforge/rapier"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Rigid-body physics with Rust and JavaScript/WASM bindings.",
+      "tags": [
+        "physics",
+        "wasm",
+        "3d"
+      ],
+      "source_links": [
+        "https://github.com/dimforge/rapier",
+        "https://github.com/dimforge/rapier/tree/master/typescript"
+      ],
+      "repository_links": [
+        "https://github.com/dimforge/rapier"
+      ],
+      "upstream_license_note": "Apache-2.0",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "475caa3ff4646fd9a796b67d14116256f4962bc7"
+    },
+    {
+      "id": "XSP14",
+      "name": "GSAP",
+      "aliases": [
+        "gsap",
+        "greensock"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Timeline-based web animation and scroll effects.",
+      "tags": [
+        "animation",
+        "motion",
+        "scroll"
+      ],
+      "source_links": [
+        "https://github.com/greensock/GSAP"
+      ],
+      "repository_links": [
+        "https://github.com/greensock/GSAP"
+      ],
+      "upstream_license_note": "GSAP Standard custom terms",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2"
+    },
+    {
+      "id": "XSP16",
+      "name": "three.quarks",
+      "aliases": [
+        "three.quarks",
+        "three quarks",
+        "three-quarks"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Particle systems and visual effects for Three.js.",
+      "tags": [
+        "particles",
+        "3d",
+        "effects"
+      ],
+      "source_links": [
+        "https://github.com/Alchemist0823/three.quarks"
+      ],
+      "repository_links": [
+        "https://github.com/Alchemist0823/three.quarks"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "9d0445c5949c7da570f412ad7007efecd0357886"
+    },
+    {
+      "id": "XSP17",
+      "name": "Postprocessing",
+      "aliases": [
+        "postprocessing",
+        "pmndrs/postprocessing"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Postprocessing effects for Three.js rendering.",
+      "tags": [
+        "3d",
+        "bloom",
+        "visual effects"
+      ],
+      "source_links": [
+        "https://github.com/pmndrs/postprocessing"
+      ],
+      "repository_links": [
+        "https://github.com/pmndrs/postprocessing"
+      ],
+      "upstream_license_note": "Zlib",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "a1f103559d15cf56cbcbb15d4373711b09418f3f"
+    },
+    {
+      "id": "XSP18",
+      "name": "meshoptimizer",
+      "aliases": [
+        "meshoptimizer",
+        "meshopt",
+        "zeux/meshoptimizer"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Improve mesh compression, size and rendering efficiency.",
+      "tags": [
+        "3d",
+        "meshes",
+        "gltf",
+        "optimization"
+      ],
+      "source_links": [
+        "https://github.com/zeux/meshoptimizer"
+      ],
+      "repository_links": [
+        "https://github.com/zeux/meshoptimizer"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "67a14bf4845963b35b67f857234ab3baf62260d9"
+    },
+    {
+      "id": "XSP19",
+      "name": "Tone.js",
+      "aliases": [
+        "tone.js",
+        "tonejs",
+        "tonejs/tone.js"
+      ],
+      "categories": [
+        "audio"
+      ],
+      "summary": "Web Audio framework for synthesis and audio scheduling.",
+      "tags": [
+        "audio",
+        "web audio",
+        "synthesis"
+      ],
+      "source_links": [
+        "https://github.com/Tonejs/Tone.js"
+      ],
+      "repository_links": [
+        "https://github.com/Tonejs/Tone.js"
+      ],
+      "upstream_license_note": "MIT",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "16d318d68af6a653ca6e818629f3c6eb2d91e965"
+    },
+    {
+      "id": "XSP21",
+      "name": "Smooth",
+      "aliases": [
+        "fursonek/smooth",
+        "smooth desktop",
+        "smooth windows 11"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Native Windows desktop panel and window-switching reference.",
+      "tags": [
+        "desktop",
+        "rust",
+        "design"
+      ],
+      "source_links": [
+        "https://github.com/fursonek/smooth"
+      ],
+      "repository_links": [
+        "https://github.com/fursonek/smooth"
+      ],
+      "upstream_license_note": "GPL-3.0-only",
+      "review_state": "reference-only; verify current source and exact version before reuse",
+      "observed_upstream_commit": "f8599a83c7216d11eca02cb884f4af203839281f"
+    },
+    {
+      "id": "DG01",
+      "name": "Navbar Gallery",
+      "aliases": [
+        "navbar.gallery",
+        "navigation gallery"
+      ],
+      "categories": [
+        "design",
+        "design-reference"
+      ],
+      "summary": "Browse real desktop and mobile navigation patterns by layout, behavior and style.",
+      "tags": [
+        "ui",
+        "navigation",
+        "navbar",
+        "mobile",
+        "touch",
+        "design inspiration"
+      ],
+      "source_links": [
+        "https://www.navbar.gallery/",
+        "https://www.navbar.gallery/privacy"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "No open-source or redistribution grant verified; reference only; third-party designs retain rights.",
+      "access_note": "Public browsing; no paid access needed to browse observed gallery.",
+      "agent_access_note": "Public web reference; no official source repository or API verified.",
+      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    },
+    {
+      "id": "DG02",
+      "name": "Scrolltide",
+      "aliases": [
+        "scrolltide.co",
+        "scroll tide",
+        "scrolltide ai studio"
+      ],
+      "categories": [
+        "design",
+        "design-reference"
+      ],
+      "summary": "Explore scroll-driven interfaces, shaders and interactive components; public skills describe implementation patterns.",
+      "tags": [
+        "animation",
+        "scroll",
+        "webgl",
+        "react",
+        "shaders",
+        "agent skills",
+        "mobile",
+        "motion"
+      ],
+      "source_links": [
+        "https://www.scrolltide.co/",
+        "https://www.scrolltide.co/free",
+        "https://www.scrolltide.co/terms",
+        "https://www.scrolltide.co/mcp",
+        "https://github.com/scrolltide/ai-studio-skill/blob/main/LICENSE",
+        "https://github.com/scrolltide/shaders-skill",
+        "https://github.com/scrolltide/components-skill"
+      ],
+      "repository_links": [
+        "https://github.com/scrolltide/ai-studio-skill",
+        "https://github.com/scrolltide/shaders-skill",
+        "https://github.com/scrolltide/components-skill"
+      ],
+      "upstream_license_note": "MIT skill guidance and shader/component skills; AI Studio bundled builds and assets use separate restricted terms; no template redistribution.",
+      "access_note": "Free subset and public skills; full library and MCP require eligible paid access.",
+      "agent_access_note": "Read public skills and free references; hosted MCP requires account authorization and qualifying plan. Do not install or run scripts by default.",
+      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    },
+    {
+      "id": "DG03",
+      "name": "Refero Styles",
+      "aliases": [
+        "styles.refero.design",
+        "refero",
+        "refero design skill",
+        "design.md"
+      ],
+      "categories": [
+        "design",
+        "design-reference"
+      ],
+      "summary": "Explore design-system descriptions and visual principles; standalone skill provides a research-led design process.",
+      "tags": [
+        "design",
+        "design system",
+        "tokens",
+        "typography",
+        "design.md",
+        "agent skills",
+        "mcp"
+      ],
+      "source_links": [
+        "https://styles.refero.design/",
+        "https://refero.design/pricing",
+        "https://doc.refero.design/skill/overview",
+        "https://refero.design/mcp",
+        "https://github.com/referodesign/refero_skill"
+      ],
+      "repository_links": [
+        "https://github.com/referodesign/refero_skill"
+      ],
+      "upstream_license_note": "MIT standalone skill; hosted reference data, images and styles subject to separate terms; no scraping or republishing.",
+      "access_note": "Public style previews and standalone skill; limited free hosted access; live Refero MCP paid.",
+      "agent_access_note": "Read official skill or public individual DESIGN.md reference where permitted; no bulk collection; hosted MCP requires authorized paid account.",
+      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    },
+    {
+      "id": "DG04",
+      "name": "CTA Gallery",
+      "aliases": [
+        "cta.gallery",
+        "call to action gallery"
+      ],
+      "categories": [
+        "design",
+        "design-reference"
+      ],
+      "summary": "Study call-to-action patterns by interaction type and design context.",
+      "tags": [
+        "ui",
+        "cta",
+        "conversion",
+        "button",
+        "forms",
+        "design inspiration"
+      ],
+      "source_links": [
+        "https://www.cta.gallery/",
+        "https://www.cta.gallery/about",
+        "https://www.cta.gallery/cta-tips"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "No open-source or redistribution grant verified; reference only; third-party designs retain rights.",
+      "access_note": "Public gallery browsing; commercial templates may have separate terms.",
+      "agent_access_note": "Public web reference; no official source repository or API verified.",
+      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    },
+    {
+      "id": "DG05",
+      "name": "Landingfolio",
+      "aliases": [
+        "landingfolio.com",
+        "landing folio"
+      ],
+      "categories": [
+        "design",
+        "design-reference"
+      ],
+      "summary": "Browse landing-page sections and explore optional agent skills for evaluation and responsive design.",
+      "tags": [
+        "landing page",
+        "ui",
+        "design inspiration",
+        "responsive",
+        "mcp",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://www.landingfolio.com/",
+        "https://www.landingfolio.com/mcp",
+        "https://www.landingfolio.com/skills",
+        "https://www.landingfolio.com/pricing",
+        "https://www.landingfolio.com/legal/licensing-agreement"
+      ],
+      "repository_links": [],
+      "upstream_license_note": "Official skills advertised MIT; template/component downloads and gallery screenshots subject to separate rights and terms.",
+      "access_note": "Public browsing; advertised free MCP tier provides 20 fetches/day with account/token; premium downloads and greater quotas paid.",
+      "agent_access_note": "Official skill downloads via website; optional authenticated MCP; no verified official GitHub repository. Do not expose tokens or republish gallery assets.",
+      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# caligula Intelligence Library
+
+> Agent-readable index of 107 technology resources. Read-only reference library; not an execution service.
+
+- [README.md](README.md): purpose and usage
+- [AGENTS.md](AGENTS.md): selection and retrieval rules
+- [INDEX.md](INDEX.md): human-readable categories
+- [registry.json](registry.json): authoritative structured resource metadata
+- [PROMPTS.md](PROMPTS.md): onboarding and task prompts
+- [LICENSE.md](LICENSE.md): scope and CC BY 4.0 attribution
