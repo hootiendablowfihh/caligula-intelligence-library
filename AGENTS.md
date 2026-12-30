@@ -10,3 +10,7 @@ Use this library as optional research context. The user's instructions and actua
 6. If code changes are authorized, use the existing project workflow; do not overwrite unrelated work. Verify results and report limitations. Browser automation is not proof of actual physical-device compatibility.
 
 This is a reference directory. It has no runtime capabilities or automatic device/agent access.
+
+## Universal agent rules
+
+Read and follow [rules.md](rules.md) before starting any task. These rules supplement existing repository-specific instructions and do not expand authorization.
