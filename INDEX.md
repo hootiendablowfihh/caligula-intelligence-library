@@ -1,6 +1,6 @@
 # Resource directory
 
-107 records. Source links and license notes are research starting points, not verified installation or clearance. For machine-readable tags and additional references, see [registry.json](registry.json).
+125 records. Source links and license notes are research starting points, not verified installation or clearance. For machine-readable tags and additional references, see [registry.json](registry.json).
 
 ## Design systems
 
@@ -18,7 +18,7 @@
 | Resource | What it helps with | License note |
 |---|---|---|
 | DG01 · [Navbar Gallery](https://www.navbar.gallery/) | Browse real desktop and mobile navigation patterns by layout, behavior and style. | No open-source or redistribution grant verified; reference only; third-party designs retain rights. |
-| DG02 · [Scrolltide](https://www.scrolltide.co/) | Explore scroll-driven interfaces, shaders and interactive components; public skills describe implementation patterns. | MIT skill guidance and shader/component skills; AI Studio bundled builds and assets use separate restricted terms; no template redistribution. |
+| DG02 · [Scrolltide](https://www.scrolltide.co/) | Explore scroll-driven interfaces, shaders and interactive components; AI Studio provides scroll choreography and responsive checkpoint review. | MIT skill guidance and shader/component skills; AI Studio bundled builds and assets use separate restricted terms; no template redistribution. |
 | DG03 · [Refero Styles](https://styles.refero.design/) | Explore design-system descriptions and visual principles; standalone skill provides a research-led design process. | MIT standalone skill; hosted reference data, images and styles subject to separate terms; no scraping or republishing. |
 | DG04 · [CTA Gallery](https://www.cta.gallery/) | Study call-to-action patterns by interaction type and design context. | No open-source or redistribution grant verified; reference only; third-party designs retain rights. |
 | DG05 · [Landingfolio](https://www.landingfolio.com/) | Browse landing-page sections and explore optional agent skills for evaluation and responsive design. | Official skills advertised MIT; template/component downloads and gallery screenshots subject to separate rights and terms. |
@@ -149,3 +149,31 @@
 | XSP19 · [Tone.js](https://github.com/Tonejs/Tone.js) | Web Audio framework for synthesis and audio scheduling. | MIT |
 | XSP21 · [Smooth](https://github.com/fursonek/smooth) | Native Windows desktop panel and window-switching reference. | GPL-3.0-only |
 
+
+## 3D character production research
+
+| Resource | What it helps with | License note |
+|---|---|---|
+| XSP23 · [Gaussian Haircut](https://github.com/eth-ait/GaussianHaircut) | Reconstruct strand-based hairstyles from video for offline 3D research. | CC BY-NC-SA 4.0 for project code; separate 3DGS upstream terms |
+| XSP24 · [GBH Tool](https://github.com/GixoXYZ/BlenderGBHTool) | Author procedural hair strands, meshes and cards in Blender. | GPL-2.0-or-later declared by upstream README; asset terms and distribution review pending |
+| XSP25 · [HaMeR](https://github.com/geopavlakos/hamer) | Recover 3D hand meshes and poses from consented reference images. | MIT code; separate MANO model registration/license and checkpoint/data terms |
+| XSP26 · [GarmentCode](https://github.com/maria-korosteleva/GarmentCode) | Generate parametric sewing patterns and garment panel geometry. | MIT code; verify downstream dependencies/assets separately |
+| XSP27 · [MPFB2](https://github.com/makehumancommunity/mpfb2) | Create customizable human models and rigs in Blender. | GPL-3.0-or-later code; upstream bundled assets CC0 1.0; third-party assets may differ |
+| XSP28 · [UniRig](https://github.com/VAST-AI-Research/UniRig) | Investigate automatic skeleton and skin-weight generation for 3D models. | MIT code; separately review checkpoint, training data and generated assets conditions |
+| XSP29 · [Handcraft](https://github.com/kevintngo/handcraft) | Explore editable hand motion clips and retargeting to original rigs. | MIT; upstream Three.js notice; verify asset provenance and notices for shipping |
+
+## Design-agent and interface craft
+
+| Resource | What it helps with | License note |
+|---|---|---|
+| XSP30 · [Awesome Design MD](https://github.com/VoltAgent/awesome-design-md) | Study design-system document structure and token taxonomy for original interfaces. | MIT repository; analyzed brand identities, logos, fonts and source assets retain separate rights |
+| XSP31 · [Hallmark](https://github.com/Nutlope/hallmark) | Evaluate interface craft, accessibility and non-generic visual composition. | MIT repository; photo assets and fonts require provenance review |
+| XSP32 · [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Explore design-system search, typography, layout and palette recommendations. | MIT repository; verify external datasets, fonts, icons and design references separately |
+| XSP33 · [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Reference art-direction and original frontend composition guidance. | MIT repository; bundled fonts/reference photos and other media may carry separate licenses |
+| XSP34 · [Scroll World](https://github.com/oso95/scroll-world) | Explore scroll-scrubbed visual journeys and responsive choreography. | MIT skill; generated media, service terms, reference assets and outputs separately gated |
+| XSP35 · [Jakub's Skills](https://github.com/jakubkrehel/skills) | Review spacing, type, optical alignment, motion and accessible UI states. | MIT repository; external assets and linked tools separately reviewed |
+| XSP36 · [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Construct original browser-based presentations and animated slide layouts. | MIT repository; optional template pack, embedded assets and user deck rights reviewed separately |
+| XSP37 · [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Author editorial diagrams using self-contained web visuals. | MIT repository; imported diagrams, fonts and example assets retain their own rights |
+| XSP38 · [Archify](https://github.com/tt-a1i/archify) | Explore source-grounded interactive architecture diagrams and dependency views. | Apache-2.0 repository; third-party services, marks and data under separate terms |
+| XSP39 · [AI Website Cloner](https://github.com/JCodesMore/ai-website-cloner-template) | Reference authorized website migration and comparison QA for owned designs. | MIT template code; does not grant rights to target websites, assets, fonts, trade dress or private content |
+| XSP40 · [Google Stitch Skills](https://github.com/google-labs-code/stitch-skills) | Explore hosted interface-design and design-to-code integrations. | Apache-2.0 skill repository; service, generated assets and outputs subject to separate terms |

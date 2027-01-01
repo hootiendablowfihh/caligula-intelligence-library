@@ -9,6 +9,8 @@ Use this library as optional research context. The user's instructions and actua
 5. Return recommendations with resource IDs, direct source links, tradeoffs, validation criteria, and a proposed implementation. No cloning, dependency installation, tool execution, paid service, project edits, or deployment unless separately authorized by the user. Read-only retrieval is sufficient for initial research.
 6. If code changes are authorized, use the existing project workflow; do not overwrite unrelated work. Verify results and report limitations. Browser automation is not proof of actual physical-device compatibility.
 
+Observed upstream commits are research snapshots, not dependency locks. A HOLD entry remains discoverable for research but does not authorize execution, third-party asset reuse, paid services or credentials. Preserve original project identity.
+
 This is a reference directory. It has no runtime capabilities or automatic device/agent access.
 
 ## Universal agent rules

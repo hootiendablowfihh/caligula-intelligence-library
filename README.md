@@ -1,12 +1,12 @@
 # caligula Intelligence Library
 
-A curated, agent-readable index of **107 technology resources** for building software.
+A curated, agent-readable index of **125 technology resources** for building software.
 
 Instead of hunting for scattered libraries, technical references and development tools, start with a searchable collection of upstream sources. Find a relevant resource, read its official documentation, verify compatibility and licensing, and use it in the project you are actually building.
 
 ## Start here
 
-- [INDEX.md](INDEX.md) — browse the 107 resources by category.
+- [INDEX.md](INDEX.md) — browse the 125 resources by category.
 - [registry.json](registry.json) — structured resource records, aliases, tags, repository and source links.
 - [AGENTS.md](AGENTS.md) — instructions for AI coding agents.
 - [PROMPTS.md](PROMPTS.md) — copy-ready onboarding and task prompts.
@@ -14,7 +14,7 @@ Instead of hunting for scattered libraries, technical references and development
 
 ## What it is (and isn't)
 
-A free reference library for developers and coding agents. It contains original directory entries and guidance, not vendored third-party software or an execution service. There are 107 distinct resource records; 96 include repository links (103 distinct linked repository URLs). Other records are documentation, specifications, or design-reference sites. Some resources are commercial, restricted, or have separate asset/service terms. Entries are not guarantees that tools are free for every use, safe, maintained, tested, or compatible.
+A free reference library for developers and coding agents. It contains original directory entries and guidance, not vendored third-party software or an execution service. There are 125 distinct resource records; 114 include repository links (122 distinct linked repository URLs). Other records are documentation, specifications, or design-reference sites. Some resources are commercial, restricted, or have separate asset/service terms. Entries are not guarantees that tools are free for every use, safe, maintained, tested, or compatible.
 
 No installation, API key, account, runtime, deployment, or paid service is needed to read this library. If you decide to use a linked tool, review its current official documentation and exact license, dependency versions, security, platform requirements, costs and permissions first.
 
@@ -27,6 +27,9 @@ No installation, API key, account, runtime, deployment, or paid service is neede
 - **Simulation, audio, and QA:** [Rapier](https://github.com/dimforge/rapier), [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world), [Tone.js](https://github.com/Tonejs/Tone.js), [meshoptimizer](https://github.com/zeux/meshoptimizer), [Playwright](https://github.com/microsoft/playwright).
 
 Some design references and agent services have paid plans or restrictive terms. Use free references first; consult the resource record for access and licensing notes. No service is connected by this directory.
+
+- **Character production:** [MPFB2](https://github.com/makehumancommunity/mpfb2), [GarmentCode](https://github.com/maria-korosteleva/GarmentCode), [UniRig](https://github.com/VAST-AI-Research/UniRig) and [Handcraft](https://github.com/kevintngo/handcraft) (offline research; separate model and asset rights).
+- **Interface craft and documentation:** [Hallmark](https://github.com/Nutlope/hallmark), [Jakub's Skills](https://github.com/jakubkrehel/skills), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Diagram Design](https://github.com/cathrynlavery/diagram-design) and [Archify](https://github.com/tt-a1i/archify).
 
 ## Quick-start prompt
 

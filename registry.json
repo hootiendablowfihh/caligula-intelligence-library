@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "caligula Intelligence Library",
   "release": "Developer Preview",
-  "record_count": 107,
+  "record_count": 125,
   "license": "CC-BY-4.0 (original catalog only)",
   "resources": [
     {
@@ -2604,13 +2604,16 @@
       "aliases": [
         "scrolltide.co",
         "scroll tide",
-        "scrolltide ai studio"
+        "scrolltide ai studio",
+        "scrolltide-ai-studio",
+        "scrolltide/ai-studio-skill",
+        "ai-studio-skill"
       ],
       "categories": [
         "design",
         "design-reference"
       ],
-      "summary": "Explore scroll-driven interfaces, shaders and interactive components; public skills describe implementation patterns.",
+      "summary": "Explore scroll-driven interfaces, shaders and interactive components; AI Studio provides scroll choreography and responsive checkpoint review.",
       "tags": [
         "animation",
         "scroll",
@@ -2628,7 +2631,8 @@
         "https://www.scrolltide.co/mcp",
         "https://github.com/scrolltide/ai-studio-skill/blob/main/LICENSE",
         "https://github.com/scrolltide/shaders-skill",
-        "https://github.com/scrolltide/components-skill"
+        "https://github.com/scrolltide/components-skill",
+        "https://github.com/scrolltide/ai-studio-skill/tree/c8c10b236cb6be5ad3bb30e31b51bfe521ad23a8"
       ],
       "repository_links": [
         "https://github.com/scrolltide/ai-studio-skill",
@@ -2638,7 +2642,8 @@
       "upstream_license_note": "MIT skill guidance and shader/component skills; AI Studio bundled builds and assets use separate restricted terms; no template redistribution.",
       "access_note": "Free subset and public skills; full library and MCP require eligible paid access.",
       "agent_access_note": "Read public skills and free references; hosted MCP requires account authorization and qualifying plan. Do not install or run scripts by default.",
-      "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+      "review_state": "reference-only; AI Studio upstream snapshot reviewed 2026-12-31; verify current terms and compatibility before use",
+      "observed_upstream_commit": "c8c10b236cb6be5ad3bb30e31b51bfe521ad23a8"
     },
     {
       "id": "DG03",
@@ -2741,6 +2746,591 @@
       "access_note": "Public browsing; advertised free MCP tier provides 20 fetches/day with account/token; premium downloads and greater quotas paid.",
       "agent_access_note": "Official skill downloads via website; optional authenticated MCP; no verified official GitHub repository. Do not expose tokens or republish gallery assets.",
       "review_state": "reference-only; official sources reviewed 2026-12-27; verify current terms and compatibility before use"
+    },
+    {
+      "id": "XSP23",
+      "name": "Gaussian Haircut",
+      "aliases": [
+        "gaussian haircut",
+        "gaussianhaircut",
+        "eth-ait/gaussianhaircut"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Reconstruct strand-based hairstyles from video for offline 3D research.",
+      "tags": [
+        "hair",
+        "3d",
+        "gaussian splatting",
+        "reconstruction",
+        "blender",
+        "cuda"
+      ],
+      "source_links": [
+        "https://github.com/eth-ait/GaussianHaircut",
+        "https://github.com/eth-ait/GaussianHaircut/tree/c18714ddfb799029f7cd8f53984dfdd978e87ee8"
+      ],
+      "repository_links": [
+        "https://github.com/eth-ait/GaussianHaircut"
+      ],
+      "upstream_license_note": "CC BY-NC-SA 4.0 for project code; separate 3DGS upstream terms",
+      "access_note": "CUDA 11.8, Blender 3.6, learned priors and reconstruction; capture video",
+      "agent_access_note": "Research-only hair reconstruction; require commercial clearance, model/dependency rights and a licensed input video; no execution.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "c18714ddfb799029f7cd8f53984dfdd978e87ee8"
+    },
+    {
+      "id": "XSP24",
+      "name": "GBH Tool",
+      "aliases": [
+        "gbh tool",
+        "blendergbhtool",
+        "gixoxyz/blendergbhtool"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Author procedural hair strands, meshes and cards in Blender.",
+      "tags": [
+        "hair",
+        "blender",
+        "procedural",
+        "3d",
+        "hair cards"
+      ],
+      "source_links": [
+        "https://github.com/GixoXYZ/BlenderGBHTool",
+        "https://github.com/GixoXYZ/BlenderGBHTool/tree/f347e7d509e2f255c10b60cfd7bbdef14326c41c"
+      ],
+      "repository_links": [
+        "https://github.com/GixoXYZ/BlenderGBHTool"
+      ],
+      "upstream_license_note": "GPL-2.0-or-later declared by upstream README; asset terms and distribution review pending",
+      "access_note": "Blender hair system; GBH 2.2.x requires Blender 4.2; paid updates supported through Gumroad",
+      "agent_access_note": "Evaluate original hair strands, cards and meshes in a separate Blender test; no purchase, purchase bypass or installation.",
+      "review_state": "reference-only; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "f347e7d509e2f255c10b60cfd7bbdef14326c41c"
+    },
+    {
+      "id": "XSP25",
+      "name": "HaMeR",
+      "aliases": [
+        "hamer",
+        "hand mesh recovery",
+        "geopavlakos/hamer"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Recover 3D hand meshes and poses from consented reference images.",
+      "tags": [
+        "hands",
+        "3d",
+        "mesh",
+        "computer vision",
+        "cuda"
+      ],
+      "source_links": [
+        "https://github.com/geopavlakos/hamer",
+        "https://github.com/geopavlakos/hamer/tree/3a01849f4148352e9260b69bf28b65d1671a4905"
+      ],
+      "repository_links": [
+        "https://github.com/geopavlakos/hamer"
+      ],
+      "upstream_license_note": "MIT code; separate MANO model registration/license and checkpoint/data terms",
+      "access_note": "Python 3.10, PyTorch CUDA 11.7 example, ViTPose, pretrained weights and MANO_RIGHT.pkl",
+      "agent_access_note": "Research candidate for image-to-hand mesh; model and data permissions must be resolved; use consented reference inputs only.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "3a01849f4148352e9260b69bf28b65d1671a4905"
+    },
+    {
+      "id": "XSP26",
+      "name": "GarmentCode",
+      "aliases": [
+        "garmentcode",
+        "garment code",
+        "pygarment",
+        "maria-korosteleva/garmentcode"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Generate parametric sewing patterns and garment panel geometry.",
+      "tags": [
+        "clothing",
+        "garments",
+        "patterns",
+        "python",
+        "3d"
+      ],
+      "source_links": [
+        "https://github.com/maria-korosteleva/GarmentCode",
+        "https://github.com/maria-korosteleva/GarmentCode/tree/3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb"
+      ],
+      "repository_links": [
+        "https://github.com/maria-korosteleva/GarmentCode"
+      ],
+      "upstream_license_note": "MIT code; verify downstream dependencies/assets separately",
+      "access_note": "pygarment 2.0.2 manifest; NumPy <2, SciPy, SVG tools, trimesh, libigl, pyrender, CGAL",
+      "agent_access_note": "Prototype parametric clothing panels and SVG pattern outputs in an isolated offline fixture before cloth simulation.",
+      "review_state": "reference-only; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "3b3c23cff7fb541238da3bfa3dbe8263ab8a97eb"
+    },
+    {
+      "id": "XSP27",
+      "name": "MPFB2",
+      "aliases": [
+        "mpfb",
+        "mpfb2",
+        "makehuman plugin for blender",
+        "makehumancommunity/mpfb2"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Create customizable human models and rigs in Blender.",
+      "tags": [
+        "characters",
+        "blender",
+        "human",
+        "rigging",
+        "3d"
+      ],
+      "source_links": [
+        "https://github.com/makehumancommunity/mpfb2",
+        "https://github.com/makehumancommunity/mpfb2/tree/113dd36d0fc07068651ce4a9b12e9afd437e0f8e"
+      ],
+      "repository_links": [
+        "https://github.com/makehumancommunity/mpfb2"
+      ],
+      "upstream_license_note": "GPL-3.0-or-later code; upstream bundled assets CC0 1.0; third-party assets may differ",
+      "access_note": "Blender >=4.2; separate addon and asset provenance",
+      "agent_access_note": "Preferred base mesh investigation; generate original consenting/synthetic characters and validate rig and export rights.",
+      "review_state": "reference-only; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "113dd36d0fc07068651ce4a9b12e9afd437e0f8e"
+    },
+    {
+      "id": "XSP28",
+      "name": "UniRig",
+      "aliases": [
+        "unirig",
+        "uni rig",
+        "vast-ai-research/unirig"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Investigate automatic skeleton and skin-weight generation for 3D models.",
+      "tags": [
+        "rigging",
+        "skinning",
+        "animation",
+        "3d",
+        "cuda"
+      ],
+      "source_links": [
+        "https://github.com/VAST-AI-Research/UniRig",
+        "https://github.com/VAST-AI-Research/UniRig/tree/6793c6640ff01c8fb389f3993434124bb43d2933"
+      ],
+      "repository_links": [
+        "https://github.com/VAST-AI-Research/UniRig"
+      ],
+      "upstream_license_note": "MIT code; separately review checkpoint, training data and generated assets conditions",
+      "access_note": "Python 3.11, PyTorch >=2.3.1 tested, CUDA (8GB+ VRAM for generation), sparse/graph extensions and optional Blender",
+      "agent_access_note": "Automatic skeleton/skin weights candidate; pinned fixture and rights review first; upstream identifies SkinTokens as successor, not evaluated or adopted.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "6793c6640ff01c8fb389f3993434124bb43d2933"
+    },
+    {
+      "id": "XSP29",
+      "name": "Handcraft",
+      "aliases": [
+        "handcraft",
+        "kevintngo/handcraft",
+        "handcraft hand animations"
+      ],
+      "categories": [
+        "graphics"
+      ],
+      "summary": "Explore editable hand motion clips and retargeting to original rigs.",
+      "tags": [
+        "hands",
+        "animation",
+        "gltf",
+        "blender",
+        "unreal"
+      ],
+      "source_links": [
+        "https://github.com/kevintngo/handcraft",
+        "https://github.com/kevintngo/handcraft/tree/af2c578e6489afe88bf5dcc092a5da5cac11be68"
+      ],
+      "repository_links": [
+        "https://github.com/kevintngo/handcraft"
+      ],
+      "upstream_license_note": "MIT; upstream Three.js notice; verify asset provenance and notices for shipping",
+      "access_note": "Browser demo, Blender 5.2 files, GLB, Unreal 5.9 plugin; 64 motions usable on either hand",
+      "agent_access_note": "Evaluate retargeting a licensed sample action, timing, grip/contact and joint mapping; no downloads/install until approved.",
+      "review_state": "reference-only; source snapshot reviewed 2026-12-31; runtime not tested",
+      "observed_upstream_commit": "af2c578e6489afe88bf5dcc092a5da5cac11be68"
+    },
+    {
+      "id": "XSP30",
+      "name": "Awesome Design MD",
+      "aliases": [
+        "awesome design md",
+        "awesome design.md",
+        "awesome-design-md",
+        "voltagent/awesome-design-md"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Study design-system document structure and token taxonomy for original interfaces.",
+      "tags": [
+        "design.md",
+        "design system",
+        "tokens",
+        "typography",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/VoltAgent/awesome-design-md",
+        "https://github.com/VoltAgent/awesome-design-md/tree/990a5dcc995de6690a4af28ad65c2cad0b2eb475"
+      ],
+      "repository_links": [
+        "https://github.com/VoltAgent/awesome-design-md"
+      ],
+      "upstream_license_note": "MIT repository; analyzed brand identities, logos, fonts and source assets retain separate rights",
+      "access_note": "Markdown design-system reference; optional external site/tools not required for reading",
+      "agent_access_note": "Use token taxonomy, hierarchy and broad principles to author an original project-specific design contract; never recreate proprietary interfaces or use brand assets without authorization.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "990a5dcc995de6690a4af28ad65c2cad0b2eb475"
+    },
+    {
+      "id": "XSP31",
+      "name": "Hallmark",
+      "aliases": [
+        "hallmark",
+        "nutlope/hallmark",
+        "hallmark design skill"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Evaluate interface craft, accessibility and non-generic visual composition.",
+      "tags": [
+        "ui",
+        "critique",
+        "accessibility",
+        "agent skills",
+        "design"
+      ],
+      "source_links": [
+        "https://github.com/Nutlope/hallmark",
+        "https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+      ],
+      "repository_links": [
+        "https://github.com/Nutlope/hallmark"
+      ],
+      "upstream_license_note": "MIT repository; photo assets and fonts require provenance review",
+      "access_note": "Agent skill with browser review and optional theme/media assets; runtime not audited",
+      "agent_access_note": "Use critique categories as reference: hierarchy, intentional layout, working interactions, contrast, focus and reduced motion; preserve the approved product design.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+    },
+    {
+      "id": "XSP32",
+      "name": "UI/UX Pro Max",
+      "aliases": [
+        "ui/ux pro max",
+        "ui ux pro max",
+        "ui-ux-pro-max",
+        "ui-ux-pro-max-skill",
+        "nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Explore design-system search, typography, layout and palette recommendations.",
+      "tags": [
+        "ux",
+        "ui",
+        "palette",
+        "typography",
+        "design system",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
+      ],
+      "repository_links": [
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "upstream_license_note": "MIT repository; verify external datasets, fonts, icons and design references separately",
+      "access_note": "Agent skill; README says Python 3 standard-library search; optional CLI/package tooling",
+      "agent_access_note": "Use design-system search concepts for alternative palettes, typography, layout and token rationale. Review scripts separately before running; project tokens and owner direction win.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6"
+    },
+    {
+      "id": "XSP33",
+      "name": "Taste Skill",
+      "aliases": [
+        "taste skill",
+        "taste-skill",
+        "leonxlnx/taste-skill",
+        "design-taste-frontend"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Reference art-direction and original frontend composition guidance.",
+      "tags": [
+        "art direction",
+        "ui",
+        "typography",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/Leonxlnx/taste-skill",
+        "https://github.com/Leonxlnx/taste-skill/tree/033b4aa63209158a6a8dd90c8a20bc2e782efbca"
+      ],
+      "repository_links": [
+        "https://github.com/Leonxlnx/taste-skill"
+      ],
+      "upstream_license_note": "MIT repository; bundled fonts/reference photos and other media may carry separate licenses",
+      "access_note": "Markdown agent skills, optional local design toolbox, browser visual review and reference media",
+      "agent_access_note": "Use art-direction review, content hierarchy and original visual composition; avoid blanket restyling of approved interfaces or copying proprietary reference designs.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
+    },
+    {
+      "id": "XSP34",
+      "name": "Scroll World",
+      "aliases": [
+        "scroll world",
+        "scroll-world",
+        "oso95/scroll-world"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "summary": "Explore scroll-scrubbed visual journeys and responsive choreography.",
+      "tags": [
+        "scroll",
+        "animation",
+        "video",
+        "cinematic",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/oso95/scroll-world",
+        "https://github.com/oso95/scroll-world/tree/71cc36d3bb150248ae36a2c552f9cbf88802a79c"
+      ],
+      "repository_links": [
+        "https://github.com/oso95/scroll-world"
+      ],
+      "upstream_license_note": "MIT skill; generated media, service terms, reference assets and outputs separately gated",
+      "access_note": "Monid CLI/API balance (default paid video backend), Higgsfield credits, ffmpeg/ffprobe, Python/Pillow; not a verified real-time 3D renderer",
+      "agent_access_note": "Reference continuous scroll choreography only. Prefer existing CSS/Three.js and Scrolltide research; no credential use, paid generation, third-party assets, or service calls.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c"
+    },
+    {
+      "id": "XSP35",
+      "name": "Jakub's Skills",
+      "aliases": [
+        "jakub's skills",
+        "jakub’s skills",
+        "jakub skills",
+        "jakubkrehel/skills",
+        "better-interface"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Review spacing, type, optical alignment, motion and accessible UI states.",
+      "tags": [
+        "microinteractions",
+        "typography",
+        "accessibility",
+        "spacing",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/jakubkrehel/skills",
+        "https://github.com/jakubkrehel/skills/tree/46f3c57bdbdf8667df2722cd2ae8a2ea6fde9df6"
+      ],
+      "repository_links": [
+        "https://github.com/jakubkrehel/skills"
+      ],
+      "upstream_license_note": "MIT repository; external assets and linked tools separately reviewed",
+      "access_note": "Agent instruction collection for interface critique, motion, typography, color, accessibility and copy",
+      "agent_access_note": "Use targeted review of spacing, optical alignment, text, shadows, states and motion; preserve existing gestures rather than rewrite a product.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "46f3c57bdbdf8667df2722cd2ae8a2ea6fde9df6"
+    },
+    {
+      "id": "XSP36",
+      "name": "Frontend Slides",
+      "aliases": [
+        "frontend slides",
+        "frontend-slides",
+        "zarazhangrui/frontend-slides"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Construct original browser-based presentations and animated slide layouts.",
+      "tags": [
+        "slides",
+        "presentation",
+        "html",
+        "animation",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/zarazhangrui/frontend-slides",
+        "https://github.com/zarazhangrui/frontend-slides/tree/9906a34d640d2111f724544cbc50f7f130569ae1"
+      ],
+      "repository_links": [
+        "https://github.com/zarazhangrui/frontend-slides"
+      ],
+      "upstream_license_note": "MIT repository; optional template pack, embedded assets and user deck rights reviewed separately",
+      "access_note": "Standalone HTML/CSS/JS; optional PPT conversion via python-pptx, PDF via Node/Playwright, hosting separate",
+      "agent_access_note": "Prototype original HTML presentations using approved content; preserve source slide count and accessibility. No auto-installs, deployment or copying template assets.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "9906a34d640d2111f724544cbc50f7f130569ae1"
+    },
+    {
+      "id": "XSP37",
+      "name": "Diagram Design",
+      "aliases": [
+        "diagram design",
+        "diagram-design",
+        "cathrynlavery/diagram-design"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Author editorial diagrams using self-contained web visuals.",
+      "tags": [
+        "diagram",
+        "flowchart",
+        "svg",
+        "visualization",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/cathrynlavery/diagram-design",
+        "https://github.com/cathrynlavery/diagram-design/tree/d11bed3ec1e1da14d7c35999b493090a4f28f69a"
+      ],
+      "repository_links": [
+        "https://github.com/cathrynlavery/diagram-design"
+      ],
+      "upstream_license_note": "MIT repository; imported diagrams, fonts and example assets retain their own rights",
+      "access_note": "Self-contained HTML/SVG; optional Python checks, Playwright/Chromium export; privacy policy and network tooling review before use",
+      "agent_access_note": "Use editorial diagram principles for accurate labeled architecture, process or data diagrams. Prefer existing local rendering; verify source accuracy and export.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "d11bed3ec1e1da14d7c35999b493090a4f28f69a"
+    },
+    {
+      "id": "XSP38",
+      "name": "Archify",
+      "aliases": [
+        "archify",
+        "tt-a1i/archify"
+      ],
+      "categories": [
+        "engineering"
+      ],
+      "summary": "Explore source-grounded interactive architecture diagrams and dependency views.",
+      "tags": [
+        "architecture",
+        "diagram",
+        "code analysis",
+        "dependency graph",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/tt-a1i/archify",
+        "https://github.com/tt-a1i/archify/tree/cbda75c83a56e32508554ddb94c5a7cc2c7c6a77"
+      ],
+      "repository_links": [
+        "https://github.com/tt-a1i/archify"
+      ],
+      "upstream_license_note": "Apache-2.0 repository; third-party services, marks and data under separate terms",
+      "access_note": "Local interactive HTML, Node CLI, source analysis and optional export/CI tooling; external services separate",
+      "agent_access_note": "Evaluate local source-grounded architecture visualization on a synthetic repo first. Do not send private code or internal diagrams off-host, enable CI actions, or install without approval.",
+      "review_state": "reference-only; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "cbda75c83a56e32508554ddb94c5a7cc2c7c6a77"
+    },
+    {
+      "id": "XSP39",
+      "name": "AI Website Cloner",
+      "aliases": [
+        "ai website cloner",
+        "ai-website-cloner-template",
+        "jcodesmore/ai-website-cloner-template"
+      ],
+      "categories": [
+        "engineering"
+      ],
+      "summary": "Reference authorized website migration and comparison QA for owned designs.",
+      "tags": [
+        "migration",
+        "browser testing",
+        "comparison",
+        "next.js",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/JCodesMore/ai-website-cloner-template",
+        "https://github.com/JCodesMore/ai-website-cloner-template/tree/d0aa509f43e6f73a06ec391f88f8ab4c2a8aa79c"
+      ],
+      "repository_links": [
+        "https://github.com/JCodesMore/ai-website-cloner-template"
+      ],
+      "upstream_license_note": "MIT template code; does not grant rights to target websites, assets, fonts, trade dress or private content",
+      "access_note": "Next.js starter, Node 24+, browser capture, external websites and agent tooling; target permission and dependency/security review mandatory",
+      "agent_access_note": "Reference only for authorized owner-controlled site migration or comparison QA and original interface development. No copying proprietary interfaces, extraction of third-party assets, credentialed sites, or runtime execution by default.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "d0aa509f43e6f73a06ec391f88f8ab4c2a8aa79c"
+    },
+    {
+      "id": "XSP40",
+      "name": "Google Stitch Skills",
+      "aliases": [
+        "google stitch skills",
+        "stitch skills",
+        "stitch-skills",
+        "google-labs-code/stitch-skills"
+      ],
+      "categories": [
+        "design"
+      ],
+      "summary": "Explore hosted interface-design and design-to-code integrations.",
+      "tags": [
+        "stitch",
+        "design to code",
+        "mcp",
+        "ui",
+        "agent skills"
+      ],
+      "source_links": [
+        "https://github.com/google-labs-code/stitch-skills",
+        "https://github.com/google-labs-code/stitch-skills/tree/5f0a59a4b58fd4e1eac60b95447bfb8005412902"
+      ],
+      "repository_links": [
+        "https://github.com/google-labs-code/stitch-skills"
+      ],
+      "upstream_license_note": "Apache-2.0 skill repository; service, generated assets and outputs subject to separate terms",
+      "access_note": "Google Stitch MCP endpoint, API key or OAuth, skill interdependencies, hosted service",
+      "agent_access_note": "Reference integration pattern and design-to-code comparison only. No API key, account connection, hosted upload, MCP activation or cost until separately authorized.",
+      "review_state": "hold pending separate authorization and rights/compatibility review; source snapshot reviewed 2027-01-01; runtime not tested",
+      "observed_upstream_commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902"
     }
   ]
 }

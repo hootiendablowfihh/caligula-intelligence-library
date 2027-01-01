@@ -1,6 +1,6 @@
 # caligula Intelligence Library
 
-> Agent-readable index of 107 technology resources. Read-only reference library; not an execution service.
+> Agent-readable index of 125 technology resources. Read-only reference library; not an execution service.
 
 - [README.md](README.md): purpose and usage
 - [AGENTS.md](AGENTS.md): selection and retrieval rules

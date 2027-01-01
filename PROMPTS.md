@@ -21,3 +21,11 @@ Use with any coding assistant that can read a repository or browse its public fi
 ## Design research and device compatibility
 
 > My interface problem: [describe the flow, audience and target devices]. Look up relevant design-reference and UI resources. Prefer free, permitted references, distinguish hosted content from open-source code, and use the references to derive original design principles rather than copying a proprietary page. Propose a touch-first approach; evaluate Safari support, reduced motion, keyboard access, safe areas, and performance before recommending a dependency. Do not bypass paywalls, scrape galleries, connect an MCP service, or install skills without approval. Tell me which checks require a real device.
+
+## 3D character and creative pipeline research
+
+> For [original character / asset brief], compare relevant hair, garment, hand, rigging and animation references in the registry. Prefer existing Blender and glTF workflows; distinguish offline authoring from browser playback, model weights from source licenses, and reusable assets from third-party rights. Propose a bounded synthetic fixture and review compute costs before any separately authorized installation or execution.
+
+## Interface craft and architectural documentation
+
+> For [existing interface or architecture question], retrieve relevant design-agent or diagram tools and use their principles to improve the original project design. Compare design-system tokens, typography, surface states, touch, motion and accessibility against the approved baseline; keep architectural diagrams source-grounded. Do not clone proprietary interfaces, upload private code or activate hosted services without permission. Report source links, tradeoffs, and actual tested versus proposed changes.
